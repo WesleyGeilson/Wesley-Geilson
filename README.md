@@ -1,12 +1,12 @@
-# Opa! nem te vi haha, eu sou Wesley Geilson, muitissimo prazer! 👋
+# Opa! nem te vi haha, eu sou Wesley Geilson, é um grande prazer! 👋
 
-## Sobre Mim
-- Desenvolvedor 🇧🇷 
+## Sobre minha pessoa
+- Um "Desenvolvedor" 🇧🇷 
 - Louco por C++, python e por criar soluções criativas e eficientes!
-- Sempre em desenvolvimento
+- Sempre aprendendo coisas novas
 ---
-## 💻👨‍💻 Tecnologias que Uso
-- Linguagens: `C`, `C++`, `Python` `Pseudolinguagem` `Unreal`
+## 💻Tecnologias que eu costumo usar
+- Linguagens: `C`, `C++`, `Python` `Pseudolinguagem`
 - Ferramentas: `Visual studio`, `VS Code` `Unreal` 
 ---
 ## 🔗 Onde me encontrar?
